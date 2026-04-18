@@ -1,0 +1,35 @@
+﻿# Datasets and Images
+**/all_images/
+**/ecg data set/
+**/ptb-xl-a-large-publicly-available-electrocardiography-dataset-1.0.1/
+*.jpg
+*.png
+*.webp
+*.avif
+
+# Models (Large files)
+*.pth
+*.ptl
+
+# Node.js
+node_modules/
+dist/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+
+# IDEs
+.idea/
+.vscode/
